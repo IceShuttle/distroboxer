@@ -1,4 +1,4 @@
-# 🤖 ROS 2 Humble(Defualt) Distrobox Dev Environment
+# 🤖 ROS 2 Humble(Default) Distrobox Dev Environment
 
 A streamlined, containerized development environment for **ROS 2 Humble(Default)** using **Distrobox** + **Podman/Docker**, pre-configured with essential development tools, a polished terminal experience, and optional NVIDIA GPU support.
 
